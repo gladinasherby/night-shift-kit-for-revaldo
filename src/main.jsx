@@ -355,18 +355,7 @@ function Game({ onBack }) {
       },
     };
 
-    const charms = [
-      "🍑",
-      "☀️",
-      "❤️",
-      "🍀",
-      "📱",
-      "💬",
-      "🍕",
-      "🤗",
-      "✨",
-      "avatar",
-    ];
+    const charms = ["🍑", "☀️", "❤️", "🍀", "📱", "💬", "🍕", "🤗", "✨"];
 
     const resize = () => {
       state.dpr = Math.min(window.devicePixelRatio || 1, 2);
